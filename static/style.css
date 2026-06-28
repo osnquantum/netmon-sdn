@@ -1,0 +1,265 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#0f172a;
+    color:#ffffff;
+    font-family:Segoe UI,Tahoma,Geneva,Verdana,sans-serif;
+}
+
+/* ==============================
+   Header
+============================== */
+
+.bg-dark{
+    background:#111827!important;
+}
+
+h2,h5,h6{
+    color:#38bdf8;
+}
+
+/* ==============================
+   Cards
+============================== */
+
+.card{
+
+    background:#1e293b;
+
+    color:white;
+
+    border:none;
+
+    border-radius:12px;
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 8px 20px rgba(0,0,0,.45);
+
+}
+
+.card-header{
+
+    background:#0f172a;
+
+    border-bottom:1px solid #334155;
+
+    color:#38bdf8;
+
+}
+
+/* ==============================
+   Metric Cards
+============================== */
+
+.metric-card{
+
+    background:#1e293b;
+
+    border-radius:12px;
+
+    padding:20px;
+
+    text-align:center;
+
+    transition:.3s;
+
+    box-shadow:0 0 10px rgba(0,0,0,.35);
+
+}
+
+.metric-card:hover{
+
+    transform:scale(1.04);
+
+}
+
+.metric-card h6{
+
+    color:#94a3b8;
+
+    margin-bottom:10px;
+
+}
+
+.metric-card h2{
+
+    color:#22c55e;
+
+    font-size:34px;
+
+    margin-bottom:5px;
+
+}
+
+.metric-card small{
+
+    color:#cbd5e1;
+
+}
+
+/* ==============================
+   Topology
+============================== */
+
+.topology{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:8px;
+
+    margin-top:20px;
+
+    margin-bottom:20px;
+
+}
+
+.host{
+
+    background:#16a34a;
+
+    color:white;
+
+    padding:12px;
+
+    width:70px;
+
+    border-radius:10px;
+
+    text-align:center;
+
+    font-weight:bold;
+
+}
+
+.switch{
+
+    background:#2563eb;
+
+    color:white;
+
+    width:60px;
+
+    padding:12px;
+
+    border-radius:10px;
+
+    text-align:center;
+
+    font-weight:bold;
+
+}
+
+.link{
+
+    width:45px;
+
+    height:5px;
+
+    background:#38bdf8;
+
+    border-radius:20px;
+
+}
+
+.ip{
+
+    font-size:10px;
+
+    margin-top:5px;
+
+}
+
+/* ==============================
+   Tables
+============================== */
+
+.table{
+
+    color:white;
+
+}
+
+.table td,
+
+.table th{
+
+    border-color:#334155;
+
+}
+
+/* ==============================
+   Charts
+============================== */
+
+canvas{
+
+    background:white;
+
+    border-radius:8px;
+
+    padding:10px;
+
+}
+
+/* ==============================
+   Event Log
+============================== */
+
+#events{
+
+    background:#0f172a;
+
+    border-radius:8px;
+
+    padding:10px;
+
+    color:#22c55e;
+
+    font-family:monospace;
+
+}
+
+/* ==============================
+   Status Badges
+============================== */
+
+.badge{
+
+    font-size:13px;
+
+}
+
+/* ==============================
+   Responsive
+============================== */
+
+@media(max-width:992px){
+
+.topology{
+
+flex-wrap:wrap;
+
+}
+
+.metric-card{
+
+margin-bottom:15px;
+
+}
+
+}

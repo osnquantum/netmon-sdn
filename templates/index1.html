@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NetMon v2.0 Dashboard</title>
+
+<link rel="stylesheet" href="/static/style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>NetMon v2.0</h1>
+
+<p>IPv6 Network Performance Monitoring Framework</p>
+
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>Delay</h2>
+<p id="delay">0 ms</p>
+</div>
+
+<div class="card">
+<h2>Packet Loss</h2>
+<p id="loss">0 %</p>
+</div>
+
+<div class="card">
+<h2>PDR</h2>
+<p id="pdr">0 %</p>
+</div>
+
+<div class="card">
+<h2>Bandwidth</h2>
+<p id="bandwidth">0 %</p>
+</div>
+
+<div class="card">
+<h2>CPU</h2>
+<p id="cpu">0 %</p>
+</div>
+
+<div class="card">
+<h2>Memory</h2>
+<p id="memory">0 %</p>
+</div>
+
+<div class="card">
+<h2>Routing</h2>
+<p id="routing">0</p>
+</div>
+
+<div class="card">
+<h2>Status</h2>
+<p id="status" style="color:lime">Running</p>
+</div>
+
+</div>
+
+<div class="chart">
+
+<canvas id="delayChart"></canvas>
+
+</div>
+
+<script src="/static/app.js"></script>
+
+</body>
+
+</html>
